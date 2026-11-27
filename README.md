@@ -7,6 +7,7 @@ Parolu! malfermas EPUB, PDF, Word (DOC kaj DOCX), ODT, RTF, HTML, Markdown, FB2 
 ## Elŝuti kaj instali
 
 - [Elŝuti parolu.flatpak por Linukso x86_64](https://github.com/awender/Parolu-Linux-Releases/releases/latest/download/parolu.flatpak)
+- [Elŝuti la respondan fontkodon](https://github.com/awender/Parolu-Linux-Releases/releases/latest/download/parolu-source.tar.gz)
 - [Elŝuti la SHA-256-kontrolsumon](https://github.com/awender/Parolu-Linux-Releases/releases/latest/download/SHA256SUMS)
 - [Plej nova eldono](https://github.com/awender/Parolu-Linux-Releases/releases/latest) · [Ĉiuj eldonoj](https://github.com/awender/Parolu-Linux-Releases/releases)
 
@@ -22,7 +23,7 @@ Parolu! malfermas EPUB, PDF, Word (DOC kaj DOCX), ODT, RTF, HTML, Markdown, FB2 
 
 4. Malfermu **Parolu!** el la aplikaĵmenuo aŭ rulu `flatpak run hu.ilei.Parolu`.
 
-Se vi elŝutis ankaŭ `SHA256SUMS`, konservu ĝin apud la pakaĵo kaj rulu `sha256sum -c SHA256SUMS` antaŭ instalado. Por ĝisdatigi Parolu!, elŝutu la novan pakaĵon kaj rulu `flatpak install --user --reinstall ./parolu.flatpak`.
+Se vi elŝutis ankaŭ `SHA256SUMS`, konservu ĝin apud la elŝutitaj dosieroj kaj rulu `sha256sum --ignore-missing -c SHA256SUMS` antaŭ instalado. Por ĝisdatigi Parolu!, elŝutu la novan pakaĵon kaj rulu `flatpak install --user --reinstall ./parolu.flatpak`.
 
 ## Laŭvole uzi Vera kun Speech Dispatcher
 
@@ -32,6 +33,6 @@ Vera jam funkcias en Parolu! por legado kaj kreado de sonlibroj. Se vi volas uzi
 
 Vera estas voĉmodelo evoluigita kaj trejnita de la projekto Parolu! kaj distribuata ene de la aplikaĵa pakaĵo.
 
-La programkodo de Parolu! estas licencita laŭ [GNU GPL, versio 3 aŭ posta](https://www.gnu.org/licenses/gpl-3.0.html). La eldonaj notoj indikas, kie trovi la respondan fontkodon. La pakaĵo enhavas la aplikeblajn permesilojn kaj agnoskojn de la programaro.
+La programkodo de Parolu! estas licencita laŭ [GNU GPL, versio 3 aŭ posta](https://www.gnu.org/licenses/gpl-3.0.html). Ĉiu eldono enhavas sian respondan fontkodon, konstruinstrukciojn kaj aplikeblajn permesilojn en `parolu-source.tar.gz`.
 
 [Oficiala retejo de Parolu!](https://parolu.ilei.hu)
