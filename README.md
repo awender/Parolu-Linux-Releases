@@ -30,6 +30,8 @@ Vera jam funkcias en Parolu! por legado kaj kreado de sonlibroj. Se vi volas uzi
 
 ## Permesiloj
 
+Vera estas voĉmodelo evoluigita kaj trejnita de la projekto Parolu! kaj distribuata ene de la aplikaĵa pakaĵo.
+
 La programkodo de Parolu! estas licencita laŭ [GNU GPL, versio 3 aŭ posta](https://www.gnu.org/licenses/gpl-3.0.html). La eldonaj notoj indikas, kie trovi la respondan fontkodon. La pakaĵo enhavas la aplikeblajn permesilojn kaj agnoskojn de la programaro.
 
 [Oficiala retejo de Parolu!](https://parolu.ilei.hu)
